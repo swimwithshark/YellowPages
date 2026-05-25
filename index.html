@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Directory</title>
+    <style>
+        :root {
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --accent: #0056b3;
+            --hover-bg: #e2e8f0;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: var(--text-main);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .category {
+            margin-bottom: 2.5rem;
+        }
+        
+        .category h2 {
+            font-size: 1.5rem;
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            padding: 1rem;
+            text-decoration: none;
+            color: var(--text-main);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s;
+            display: flex;
+            align-items: center;
+            font-weight: 500;
+        }
+        
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            background-color: var(--hover-bg);
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>My Personal Directory</h1>
+
+    <div class="category">
+        <h2>Global News & Finance</h2>
+        <div class="grid">
+            <a href="https://edition.cnn.com" class="card" target="_blank">CNN</a>
+            <a href="https://www.bbc.com" class="card" target="_blank">BBC</a>
+            <a href="https://www.cnbc.com" class="card" target="_blank">CNBC</a>
+            <a href="https://www.bloomberg.com" class="card" target="_blank">Bloomberg</a>
+            <a href="https://finance.yahoo.com" class="card" target="_blank">Yahoo Finance</a>
+            <a href="https://www.reuters.com" class="card" target="_blank">Reuters</a>
+            <a href="https://apnews.com" class="card" target="_blank">Associated Press</a>
+            <a href="https://www.wsj.com" class="card" target="_blank">Wall Street Journal</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Regulators & Exchanges</h2>
+        <div class="grid">
+            <a href="https://www.bnm.gov.my" class="card" target="_blank">BNM (Malaysia)</a>
+            <a href="https://www.sc.com.my" class="card" target="_blank">Securities Commission (SC)</a>
+            <a href="https://www.bursamalaysia.com" class="card" target="_blank">Bursa Malaysia</a>
+            <a href="https://www.hkex.com.hk" class="card" target="_blank">HKSE (Hong Kong)</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Asian Media (SG, JP, CN)</h2>
+        <div class="grid">
+            <a href="https://www.straitstimes.com" class="card" target="_blank">The Straits Times (SG)</a>
+            <a href="https://www.channelnewsasia.com" class="card" target="_blank">CNA (SG)</a>
+            <a href="https://www.zaobao.com.sg" class="card" target="_blank">Lianhe Zaobao (SG)</a>
+            
+            <a href="https://asia.nikkei.com" class="card" target="_blank">Nikkei Asia (JP)</a>
+            <a href="https://www.yomiuri.co.jp" class="card" target="_blank">Yomiuri Shimbun (JP)</a>
+            <a href="https://www.japantimes.co.jp" class="card" target="_blank">The Japan Times (JP)</a>
+            
+            <a href="https://www.cctv.com" class="card" target="_blank">CCTV (CN)</a>
+            <a href="http://www.xinhuanet.com/english/" class="card" target="_blank">Xinhua (CN)</a>
+            <a href="https://www.caixinglobal.com" class="card" target="_blank">Caixin Global (CN)</a>
+            <a href="https://www.scmp.com" class="card" target="_blank">SCMP (CN/HK)</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>AI Tools & Sites</h2>
+        <div class="grid">
+            <a href="https://chat.openai.com" class="card" target="_blank">ChatGPT</a>
+            <a href="https://claude.ai" class="card" target="_blank">Claude</a>
+            <a href="https://www.perplexity.ai" class="card" target="_blank">Perplexity</a>
+            <a href="https://gemini.google.com" class="card" target="_blank">Gemini</a>
+            <a href="https://www.midjourney.com" class="card" target="_blank">Midjourney</a>
+            <a href="https://huggingface.co" class="card" target="_blank">Hugging Face</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Market Data & Macro Tracking</h2>
+        <div class="grid">
+            <a href="https://www.tradingview.com" class="card" target="_blank">TradingView</a>
+            <a href="https://www.investing.com" class="card" target="_blank">Investing.com</a>
+            <a href="https://tradingeconomics.com" class="card" target="_blank">Trading Economics</a>
+            <a href="https://fred.stlouisfed.org" class="card" target="_blank">FRED Economic Data</a>
+            <a href="https://coinmarketcap.com" class="card" target="_blank">CoinMarketCap</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Web Development & Deployment</h2>
+        <div class="grid">
+            <a href="https://github.com" class="card" target="_blank">GitHub</a>
+            <a href="https://vercel.com" class="card" target="_blank">Vercel</a>
+            <a href="https://codepen.io" class="card" target="_blank">CodePen</a>
+            <a href="https://jsonformatter.curiousconcept.com" class="card" target="_blank">JSON Formatter</a>
+            <a href="https://stackoverflow.com" class="card" target="_blank">Stack Overflow</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Client Presentation Resources</h2>
+        <div class="grid">
+            <a href="https://www.canva.com" class="card" target="_blank">Canva</a>
+            <a href="https://unsplash.com" class="card" target="_blank">Unsplash (Free Images)</a>
+            <a href="https://slidesgo.com" class="card" target="_blank">Slidesgo (Templates)</a>
+            <a href="https://coolors.co" class="card" target="_blank">Coolors (Color Palettes)</a>
+            <a href="https://prompthero.com" class="card" target="_blank">PromptHero</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Entertainment & Culture</h2>
+        <div class="grid">
+            <a href="https://www.youtube.com" class="card" target="_blank">YouTube</a>
+            <a href="https://hkmdb.com" class="card" target="_blank">HKMDB (HK Cinema)</a>
+            <a href="https://mydramalist.com" class="card" target="_blank">MyDramaList</a>
+            <a href="https://archive.org" class="card" target="_blank">Internet Archive</a>
+            <a href="https://ctext.org" class="card" target="_blank">Chinese Text Project</a>
+        </div>
+    </div>
+
+    <div class="category">
+        <h2>Alumni & Event Planning</h2>
+        <div class="grid">
+            <a href="https://notion.so" class="card" target="_blank">Notion</a>
+            <a href="https://trello.com" class="card" target="_blank">Trello</a>
+            <a href="https://docs.google.com/forms" class="card" target="_blank">Google Forms</a>
+            <a href="https://doodle.com" class="card" target="_blank">Doodle (Scheduling)</a>
+            <a href="https://www.eventbrite.com" class="card" target="_blank">Eventbrite</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
