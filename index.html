@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Directory</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 3rem 2rem;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            margin: 0 0 1.5rem 0;
+            font-size: 2.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        /* Search Bar Styles */
+        .search-container {
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        #searchInput {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            outline: none;
+            box-sizing: border-box;
+            transition: box-shadow 0.3s;
+        }
+
+        #searchInput:focus {
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem 3rem 2rem;
+        }
+        
+        .category {
+            margin-bottom: 3rem;
+            /* Default accent color, overridden by specific classes below */
+            --cat-color: #3b82f6; 
+        }
+        
+        .category h2 {
+            font-size: 1.5rem;
+            border-bottom: 3px solid var(--cat-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-main);
+            display: inline-block;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 1.25rem;
+        }
+        
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 1.25rem;
+            text-decoration: none;
+            color: var(--text-main);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border-left: 4px solid #e2e8f0;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            border-left-color: var(--cat-color);
+            color: var(--cat-color);
+        }
+
+        /* Colorful Category Themes */
+        .cat-gov { --cat-color: #e63946; }      /* Red */
+        .cat-inv { --cat-color: #2a9d8f; }      /* Teal */
+        .cat-news { --cat-color: #0077b6; }     /* Blue */
+        .cat-asia { --cat-color: #f4a261; }     /* Orange */
+        .cat-ai1 { --cat-color: #9d4edd; }      /* Purple */
+        .cat-ai2 { --cat-color: #ff006e; }      /* Pink */
+        .cat-web { --cat-color: #70e000; }      /* Bright Green */
+        .cat-cult { --cat-color: #fb8500; }     /* Amber */
+        .cat-dsgn { --cat-color: #00b4d8; }     /* Cyan */
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Personal Directory</h1>
+    <div class="search-container">
+        <input type="text" id="searchInput" onkeyup="filterLinks()" placeholder="Search links, sites, or tools...">
+    </div>
+</header>
+
+<div class="container" id="directoryContainer">
+
+    <div class="category cat-gov">
+        <h2>Malaysian Authorities & Regulators</h2>
+        <div class="grid">
+            <a href="https://www.bnm.gov.my" class="card" target="_blank">Bank Negara Malaysia (BNM)</a>
+            <a href="https://www.sc.com.my" class="card" target="_blank">Securities Commission (SC)</a>
+            <a href="https://www.bursamalaysia.com" class="card" target="_blank">Bursa Malaysia</a>
+            <a href="https://www.kwsp.gov.my" class="card" target="_blank">KWSP (EPF)</a>
+            <a href="https://mytax.hasil.gov.my" class="card" target="_blank">LHDN MyTax</a>
+            <a href="https://www.fimm.com.my" class="card" target="_blank">FIMM</a>
+            <a href="https://www.liam.org.my" class="card" target="_blank">LIAM</a>
+        </div>
+    </div>
+
+    <div class="category cat-inv">
+        <h2>Investment & Market Screeners</h2>
+        <div class="grid">
+            <a href="https://www.klsescreener.com" class="card" target="_blank">KLSE Screener</a>
+            <a href="https://i3investor.com" class="card" target="_blank">i3investor</a>
+            <a href="https://www.malaysiastock.biz" class="card" target="_blank">MalaysiaStock.Biz</a>
+            <a href="https://www.morningstar.com/en-my" class="card" target="_blank">Morningstar Malaysia</a>
+            <a href="https://www.fsmone.com.my" class="card" target="_blank">FSMOne Malaysia</a>
+            <a href="https://www.tradingview.com" class="card" target="_blank">TradingView</a>
+            <a href="https://www.investing.com" class="card" target="_blank">Investing.com</a>
+        </div>
+    </div>
+
+    <div class="category cat-news">
+        <h2>Global News & Finance</h2>
+        <div class="grid">
+            <a href="https://www.bloomberg.com" class="card" target="_blank">Bloomberg</a>
+            <a href="https://www.cnbc.com" class="card" target="_blank">CNBC</a>
+            <a href="https://finance.yahoo.com" class="card" target="_blank">Yahoo Finance</a>
+            <a href="https://www.wsj.com" class="card" target="_blank">Wall Street Journal</a>
+            <a href="https://www.reuters.com" class="card" target="_blank">Reuters</a>
+            <a href="https://edition.cnn.com" class="card" target="_blank">CNN</a>
+            <a href="https://www.bbc.com" class="card" target="_blank">BBC</a>
+        </div>
+    </div>
+
+    <div class="category cat-asia">
+        <h2>Asian Media (SG, JP, CN)</h2>
+        <div class="grid">
+            <a href="https://www.straitstimes.com" class="card" target="_blank">The Straits Times (SG)</a>
+            <a href="https://www.channelnewsasia.com" class="card" target="_blank">CNA (SG)</a>
+            <a href="https://www.zaobao.com.sg" class="card" target="_blank">Lianhe Zaobao (SG)</a>
+            <a href="https://asia.nikkei.com" class="card" target="_blank">Nikkei Asia (JP)</a>
+            <a href="https://www.japantimes.co.jp" class="card" target="_blank">The Japan Times (JP)</a>
+            <a href="https://www.scmp.com" class="card" target="_blank">SCMP (CN/HK)</a>
+            <a href="https://www.cctv.com" class="card" target="_blank">CCTV (CN)</a>
+            <a href="http://www.xinhuanet.com/english/" class="card" target="_blank">Xinhua (CN)</a>
+        </div>
+    </div>
+
+    <div class="category cat-ai1">
+        <h2>AI Chat & Research Tools</h2>
+        <div class="grid">
+            <a href="https://chat.openai.com" class="card" target="_blank">ChatGPT</a>
+            <a href="https://claude.ai" class="card" target="_blank">Claude</a>
+            <a href="https://www.perplexity.ai" class="card" target="_blank">Perplexity</a>
+            <a href="https://gemini.google.com" class="card" target="_blank">Gemini</a>
+            <a href="https://theresanaiforthat.com" class="card" target="_blank">There's An AI For That</a>
+        </div>
+    </div>
+
+    <div class="category cat-ai2">
+        <h2>AI Content Creation & Visuals</h2>
+        <div class="grid">
+            <a href="https://www.midjourney.com" class="card" target="_blank">Midjourney</a>
+            <a href="https://civitai.com" class="card" target="_blank">Civitai</a>
+            <a href="https://prompthero.com" class="card" target="_blank">PromptHero</a>
+            <a href="https://gamma.app" class="card" target="_blank">Gamma (Slide Decks)</a>
+            <a href="https://elevenlabs.io" class="card" target="_blank">ElevenLabs (Audio)</a>
+        </div>
+    </div>
+
+    <div class="category cat-web">
+        <h2>Web Development & Assets</h2>
+        <div class="grid">
+            <a href="https://github.com" class="card" target="_blank">GitHub</a>
+            <a href="https://vercel.com" class="card" target="_blank">Vercel</a>
+            <a href="https://jsonformatter.curiousconcept.com" class="card" target="_blank">JSON Formatter</a>
+            <a href="https://codepen.io" class="card" target="_blank">CodePen</a>
+            <a href="https://fontawesome.com" class="card" target="_blank">Font Awesome</a>
+        </div>
+    </div>
+
+    <div class="category cat-cult">
+        <h2>Culture, Cinema & Literature</h2>
+        <div class="grid">
+            <a href="https://hkmdb.com" class="card" target="_blank">HKMDB (HK Cinema)</a>
+            <a href="https://ctext.org" class="card" target="_blank">Chinese Text Project</a>
+            <a href="https://www.youtube.com" class="card" target="_blank">YouTube</a>
+            <a href="https://archive.org" class="card" target="_blank">Internet Archive</a>
+        </div>
+    </div>
+
+    <div class="category cat-dsgn">
+        <h2>Design & Event Coordination</h2>
+        <div class="grid">
+            <a href="https://www.canva.com" class="card" target="_blank">Canva</a>
+            <a href="https://notion.so" class="card" target="_blank">Notion</a>
+            <a href="https://docs.google.com/forms" class="card" target="_blank">Google Forms</a>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function filterLinks() {
+        let input = document.getElementById('searchInput').value.toLowerCase();
+        let categories = document.querySelectorAll('.category');
+
+        categories.forEach(category => {
+            let cards = category.querySelectorAll('.card');
+            let categoryHasVisibleCard = false;
+
+            cards.forEach(card => {
+                let text = card.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    card.style.display = "flex";
+                    categoryHasVisibleCard = true;
+                } else {
+                    card.style.display = "none";
+                }
+            });
+
+            // Hide the entire category section if no links match the search
+            if (categoryHasVisibleCard) {
+                category.style.display = "block";
+            } else {
+                category.style.display = "none";
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
